@@ -1,0 +1,19 @@
+# Data & secrets
+*.parquet
+*.xlsx
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.poetry/
+
+# IDE
+.vscode/
+.idea/
+
+# Linting cache
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
